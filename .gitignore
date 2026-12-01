@@ -1,0 +1,10 @@
+# Ignore all files by default.
+*
+
+# Keep directories traversable so allowed files can be tracked at any depth.
+!*/
+
+# Track R scripts, Markdown documentation, and this Git configuration.
+!*.R
+!*.md
+!.gitignore
